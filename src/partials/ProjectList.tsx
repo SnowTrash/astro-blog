@@ -20,7 +20,7 @@ const ProjectList = () => (
         description="Comprendido por una landing page, 
         formulario de registro y una galería 3D realizados en el
         marco del concurso de Arte generado por IA de la Universidad de Guadalajara"
-        link="https://iarte.inventores.org/"
+        link="https://iarte.inventores.org/galeria/iart-gallery/build.html"
         img={{
           src: '/assets/images/project-web-design.png',
           alt: 'Project Fire',
