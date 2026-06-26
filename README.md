@@ -20,7 +20,7 @@ Clone this project and use it to create your own Astro blog. You can check the
         </picture>
       </a>
     </td>
-    <td align="center" width="33%">
+    <!-- <td align="center" width="33%">
       <a href="https://www.coderabbit.ai?utm_source=next_js_starter&utm_medium=github&utm_campaign=next_js_starter_oss_2025">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="public/assets/images/coderabbit-logo-dark.svg?raw=true">
@@ -64,10 +64,10 @@ Clone this project and use it to create your own Astro blog. You can check the
           <img alt="Crowdin" src="public/assets/images/crowdin-dark.png?raw=true">
         </picture>
       </a>
-    </td>
+    </td> -->
     <td align="center" style=width="33%">
-      <a href="https://nextjs-boilerplate.com/pro-saas-starter-kit">
-        <img src="public/assets/images/nextjs-boilerplate-saas.png?raw=true" alt="Next.js SaaS Boilerplate with React" />
+      <a href="https://console.firebase.google.com/?hl=es">
+        <img src="public/assets/images/pngwing.com.png?raw=true" alt="Firebase />
       </a>
     </td>
   </tr>

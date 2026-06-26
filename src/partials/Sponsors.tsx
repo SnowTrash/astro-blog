@@ -3,6 +3,7 @@ import { Section } from 'astro-boilerplate-components';
 import astroLogo from '../../public/assets/images/astro-icon-light-gradient.svg';
 import firebaseLogo from '../../public/assets/images/firebase.svg';
 import githubLogo from '../../public/assets/images/github-mark.svg';
+import threeLogo from '../../public/assets/images/three-js-icon.png';
 
 const Sponsors = () => (
   <Section title="Contruuido con: ">
@@ -40,8 +41,6 @@ const Sponsors = () => (
               />
             </a>
           </td>
-        </tr>
-        <tr className="max-h-40">
           <td className="border-2 border-gray-300 p-3">
             <a href="https://firebase.google.com/" target="_blank">
               <img
@@ -62,17 +61,14 @@ const Sponsors = () => (
               />
             </a>
           </td>
-          {/* <td className="border-2 border-gray-300 p-3">
-            <a href="https://l.crowdin.com/next-js" target="_blank">
-              <img
-                src={crowdinLogo.src}
-                alt="Crowdin"
-                width={260}
-                height={224}
-              />
+          <td className="border-2 border-gray-300 p-3">
+            <a href="https://firebase.google.com/" target="_blank">
+              <img src={threeLogo.src} alt="Crowdin" width={260} height={124} />
             </a>
-          </td> */}
+          </td>
         </tr>
+        {/* <tr className="max-h-40">
+        </tr> */}
       </tbody>
     </table>
   </Section>

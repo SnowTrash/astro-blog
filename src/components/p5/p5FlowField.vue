@@ -10,7 +10,7 @@ export default {
   setup() {
     onMounted(() => {
       let sketch = function(p) {
-        let scale = 20;
+        let scale = 60;
         let inc = 0.1;
         let cols, rows;
         let fr;
@@ -25,7 +25,7 @@ export default {
           rows = ~~(p.height / scale);
           fr = p.createP(''); // We need a better way to handle this in Vue
 
-          for (let i = 0; i < 1000; i++) {
+          for (let i = 0; i < 10; i++) {
             particles[i] = new Particle(p);
           }
           p.background(255);
