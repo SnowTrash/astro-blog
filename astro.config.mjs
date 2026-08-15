@@ -5,25 +5,31 @@ import sitemap from '@astrojs/sitemap';
 import robotsTxt from 'astro-robots-txt';
 import vue from '@astrojs/vue';
 import mdx from '@astrojs/mdx';
-import { templateCompilerOptions } from '@tresjs/core'; 
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
+import { templateCompilerOptions } from '@tresjs/core';
 
-// https://astro.build/config 
 export default defineConfig({
   site: 'https://example.com/',
   trailingSlash: 'always',
-  markdown: {
-    shikiConfig: {
-      theme: 'monokai',
-    },
-  },
   integrations: [
     react(),
     tailwind({}),
     sitemap(),
     robotsTxt(),
     vue({
-      ...templateCompilerOptions
+      ...templateCompilerOptions,
     }),
-    mdx(),
+    mdx({
+      remarkPlugins: [remarkMath],
+      rehypePlugins: [rehypeKatex],
+    }),
   ],
+  markdown: {
+    shikiConfig: {
+      theme: 'monokai',
+    },
+    remarkPlugins: [remarkMath],
+    rehypePlugins: [rehypeKatex],
+  },
 });

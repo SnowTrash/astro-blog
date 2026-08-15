@@ -54,5 +54,3 @@ Aun no llegamos a los ejercicios unu
 
 5. Análisis crítico del método de Arquímedes
 6. La introducción al Cálculo que se utiliza en este libro
-
-
