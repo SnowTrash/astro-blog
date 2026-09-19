@@ -1,7 +1,7 @@
 ---
 layout: '@/templates/BasePost.astro'
-title: Indice
-description: Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur vero esse non molestias eos excepturi.
+title: Tom Apostol - Indice
+description: Libro de apostol.
 pubDate: 2022-06-06T00:00:00Z
 imgSrc: '/assets/images/Aposto/Portada.png'
 imgAlt: 'Image post'

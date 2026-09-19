@@ -1,8 +1,8 @@
 ---
 layout: '@/templates/BasePost.astro'
-title: Indice
-description: Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur vero esse non molestias eos excepturi.
-pubDate: 2022-11-09T00:00:00Z
+title: Nonlinear Dinamic and chaos - Indice
+description: Libro de Caos y No Linear calculo.
+pubDate: 2022-11-19T00:00:00Z
 imgSrc: '/assets/images/Aposto/Portada.png'
 imgAlt: 'Image post'
 ---

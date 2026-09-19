@@ -10,9 +10,9 @@ import Base from '@/templates/Base.astro';
 import { AppConfig } from '@/utils/AppConfig';
 import { sortByDate } from '@/utils/Posts';
 
-const mdPosts = await Astro.glob<IFrontmatter>('./posts/*.md');
-const mdxPosts = await Astro.glob<IFrontmatter>('./posts/*.mdx');
-const allPosts = [...mdPosts, ...mdxPosts];
+const mdxPosts = await Astro.glob<IFrontmatter>('./posts/misc/*.md');
+const mdyPosts = await Astro.glob<IFrontmatter>('./posts/math/*/*.md');
+const allPosts = [...mdxPosts, ...mdyPosts];
 const sortedPosts = sortByDate(allPosts);
 const lastThreePosts = sortedPosts.slice(0, 3);
 

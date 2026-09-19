@@ -33,10 +33,10 @@ Los huesos faciales(Esplacnocráneo) se encuentran por pares
 - Hueso hioides
 ---
 
-![Craneo Frontal](../../../public/assets/images/CraneoGato/catSkullFrontal.png)
-![Craneo Caudal](../../../public/assets/images/CraneoGato/catskullCaudal.png)
-![Craneo Ventral](../../../public/assets/images/CraneoGato/catskullVentral.png)
-![Craneo Dorsal](../../../public/assets/images/CraneoGato/catSkullDorsal.png)
+![Craneo Frontal](../../../../public/assets/images/CraneoGato/catSkullFrontal.png)
+![Craneo Caudal](../../../../public/assets/images/CraneoGato/catskullCaudal.png)
+![Craneo Ventral](../../../../public/assets/images/CraneoGato/catskullVentral.png)
+![Craneo Dorsal](../../../../public/assets/images/CraneoGato/catSkullDorsal.png)
 
 
 [Imagenes del craneo by Kristen Roosa.](https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Atlas_of_Comparative_Vertebrate_Anatomy/02:_Skeletal_systems/2.09:_Cat_skull)

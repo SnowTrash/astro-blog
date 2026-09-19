@@ -1,8 +1,8 @@
 ---
 layout: '@/templates/BasePost.astro'
 title: Capitulo 1
-description: Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur vero esse non molestias eos excepturi.
-pubDate: 2022-02-06T00:00:00Z
+description: Capitulo 1, por snow trash, escrito por snowtrash, CaaaaPiiiituulooooooo Uno.
+pubDate: 2022-04-06T00:00:00Z
 imgSrc: '/assets/images/Aposto/Cap1-pp2.png'
 imgAlt: 'Image post'
 ---
