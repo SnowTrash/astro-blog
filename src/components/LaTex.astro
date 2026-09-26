@@ -1,15 +1,19 @@
 ---
 import katex from 'katex';
 
-const { formula = '' } = Astro.props;
-const html = katex.renderToString(formula, {
-  throwOnError: false,
-  displayMode: true,
-});
+const { data = [] } = Astro.props; // Recibe un array de fórmulas
+const renderedFormulas = data.map((formula: string) =>
+  katex.renderToString(formula, {
+    throwOnError: false,
+    displayMode: true,
+  })
+);
 ---
 
-<div class='text-center'>
-  <span set:html={html} class=''></span>
+<div class='space-y-4 text-center'>
+  {renderedFormulas.map((html: string, _index: number) => (
+    <div set:html={html} class="" />
+  ))}
 </div>
 
 <link

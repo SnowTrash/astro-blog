@@ -1,0 +1,12 @@
+{
+  "body": [
+    "Test 0",
+    "\\mathbf{Calculo (SemProbMat2) - Ejemplo }",
+    "\\textit{1.- Evalue las siguientes expresiones sin utilizar calculadora}",
+    "1) \frac{ \frac{x+2}{ x^{2}-4 }}{ \frac{x+a+6}{x+2} } ",
+    "2) \frac{ \frac{x+2}{ x^{2} }}{ \frac{x+a+6}{x+2} } ",
+    "3) \frac{ \frac{ a^{2}  b^{2} }{a-b} }{ \frac{4a+10b}{2} + 4 } ",
+    "",
+    " }"
+  ]
+}

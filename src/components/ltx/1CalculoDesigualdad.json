@@ -1,0 +1,12 @@
+{
+  "body": [
+    "Test 0",
+    "\\mathbf{Calculo de una variable - Examen 0 }",
+    "\\begin{tabular}{SSSSSSS} \toprule",
+    "{$Nombre$} & {$Intervalo$} & {$Desigualdad$} & {$Grafico$}",
+    "Abierto & (a,b) & a < x < b & e",
+    "Cerrado & [a,b] & a < x < b & e",
+    "Semiabierto & (a,b] [a,b) & a < x < b & e",
+    "Infinitos & (a,inf) [a,inf) (-inf,b) (-inf,b] (inf,inf) & a < x < b & e"
+  ]
+}

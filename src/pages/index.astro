@@ -12,7 +12,9 @@ import { sortByDate } from '@/utils/Posts';
 
 const mdxPosts = await Astro.glob<IFrontmatter>('./posts/misc/*.md');
 const mdyPosts = await Astro.glob<IFrontmatter>('./posts/math/*/*.md');
+// const mdzPosts = await Astro.glob<IFrontmatter>('./posts/misc/*.mdx');
 const allPosts = [...mdxPosts, ...mdyPosts];
+// allPosts.push(...mdzPosts);
 const sortedPosts = sortByDate(allPosts);
 const lastThreePosts = sortedPosts.slice(0, 3);
 

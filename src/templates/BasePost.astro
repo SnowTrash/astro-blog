@@ -10,6 +10,7 @@ import { AppConfig } from '@/utils/AppConfig';
 import P5FlowField from '../components/p5/FlowFieldLab.vue';
 // Componente Craneo de gato
 import TheExperience from '../components/three/TheExperience.vue';
+import Latex from '../components/LaTex.astro';
 
 
 export interface Props {
@@ -25,7 +26,6 @@ import Latex from '../components/LaTex.astro';
 
 // Importa el archivo de datos
 import examData from '../components/ltx/test0_algebra.json';
-
 ---
 
 <Base head={{ title, description: content.description }}>
@@ -34,5 +34,6 @@ import examData from '../components/ltx/test0_algebra.json';
   </BlogPost>
   {title === 'Flow fields - Snow_Trash' ? <P5FlowField client:only /> : <p />}
   {title === 'Cat skull - Cráneo del gato - Snow_Trash' ? <TheExperience client:load /> : <p />}
+  {title === 'Trascendentes tempranas - Snow_Trash' ? <Latex data={examData['body']} /> : <p>No hay datos de LaTeX para este título.</p> }
   <CTA />
 </Base>

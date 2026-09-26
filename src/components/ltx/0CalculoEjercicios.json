@@ -1,0 +1,15 @@
+{
+  "body": [
+    "Ejercicios pp 33-40",
+    "\\mathbf{Calculo de una variable - Actividad 1 }",
+    "\\textit{Simplifique las siguientes fracciones}",
+    "33)  \frac{ \frac{b}{a} -  \frac{a}{b} }{ \frac{1}{a} -  \frac{1}{b} } ",
+    "34)  \frac{ \frac{1}{x+2} - 3}{ \frac{4}{x} - x } ",
+    "35)  \frac{ \frac{x}{y^{2}} - \frac{y}{ x^{2}}} {\frac{1}{y^{2}} - \frac{1}{ x^{2}}} ",
+    "36)  \frac{ \frac{r}{s} + \frac{s}{r}} { \frac{ r^{2}}{ s^{2}} - \frac{ s^{2} }{ r^{2}}}",
+    "37)  \frac{ y^{-1} +  x^{-1} }{(xy)^{-1}} ",
+    "38)  \frac{ x^{-2} -  x^{-2} }{  y^{k-2} +  x^{-2} } ",
+    "39)  \frac{ \frac{5}{x+1} +  \frac{2x}{x+3} }{ \frac{x}{x+1} +  \frac{7}{x+3}} ",
+    "40)  \frac{ \frac{3}{w} -  \frac{6}{2w+1}}{ \frac{5}{w} +  \frac{8}{2w+1}} "
+  ]
+}

@@ -22,7 +22,9 @@ type GetStaticPaths = {
 export async function getStaticPaths({ paginate }: GetStaticPaths) {
   const x = await Astro.glob<IFrontmatter>('./*/*.md');
   const y = await Astro.glob<IFrontmatter>('./math/*/*.md');
+  // const z = await Astro.glob<IFrontmatter>('./misc/*.mdx');
   const allPosts = [...x, ...y];
+  // allPosts.push(...z);
   const sortedPosts = sortByDate(allPosts);
 
   // Return a paginated collection of paths for all posts
